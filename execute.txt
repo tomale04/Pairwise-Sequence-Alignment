@@ -1,0 +1,2 @@
+To run the alignment, enter the following in the terminal:
+python align.py test_example.input my_output.txt 2>&1 | tee "logs/AlignRun_$(date +%Y-%m-%d_%H-%M-%S).txt"
